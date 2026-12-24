@@ -3,5 +3,5 @@
 # Install with:
 #   pip install -r requirements.txt -r requirements-dev.txt
 
-ruff>=0.6.0             # Linting (see pyproject.toml for rule config)
-pytest-cov>=5.0.0       # Coverage reporting (pytest itself ships in requirements.txt)
+ruff>=0.17.8             # Linting (see pyproject.toml for rule config)
+pytest-cov>=7.1.0       # Coverage reporting (pytest itself ships in requirements.txt)

@@ -6,19 +6,19 @@
 # Python 3.10+ required (uses match/case-style type hints and dataclass features).
 
 # ── Exchange connectivity ──────────────────────────────────────────────────────
-ccxt>=4.2.0             # Unified crypto exchange API (REST + WebSocket)
+ccxt>=4.5.98             # Unified crypto exchange API (REST + WebSocket)
 
 # ── Data processing ────────────────────────────────────────────────────────────
-pandas>=2.0.0           # OHLCV DataFrames, timestamp handling
-numpy>=1.24.0           # Numerical arrays, vectorised operations
-scipy>=1.10.0           # Signal processing for pivot detection (find_peaks)
+pandas>=3.1.2           # OHLCV DataFrames, timestamp handling
+numpy>=2.5.5           # Numerical arrays, vectorised operations
+scipy>=1.18.1           # Signal processing for pivot detection (find_peaks)
 
 # ── Configuration ──────────────────────────────────────────────────────────────
-python-dotenv>=1.0.0    # Load .env file into environment variables
+python-dotenv>=1.2.4    # Load .env file into environment variables
 
 # ── HTTP / networking (used by ccxt internals) ────────────────────────────────
-aiohttp>=3.9.0          # Async HTTP client for ccxt WebSocket support
-requests>=2.31.0        # Sync HTTP fallback
+aiohttp>=3.14.5          # Async HTTP client for ccxt WebSocket support
+requests>=2.34.2        # Sync HTTP fallback
 
 # ── Development / testing ─────────────────────────────────────────────────────
-pytest>=7.0.0           # Test runner
+pytest>=9.2.0           # Test runner
